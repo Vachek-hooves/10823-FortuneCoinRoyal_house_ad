@@ -4,5 +4,36 @@
   "interstitial_every_n_actions_max": 6,
   "interstitial_min_interval_ms": 60000,
   "interstitial_min_watch_ms": 3000,
-  "creatives": []
+  "creatives": [
+    {
+      "id": "coin-strike-banner",
+      "format": "image",
+      "placements": [
+        "banner"
+      ],
+      "image_url": "https://vachek-hooves.github.io/10823-FortuneCoinRoyal_house_ad/banner_simple.png",
+      "icon_url": "",
+      "title": "Coin Strike",
+      "body": "Free social slots game. No real money, no payouts.",
+      "cta_text": "PLAY FREE",
+      "bundle_id": "com.upstars.coinstrike",
+      "store_url": "https://play.google.com/store/apps/details?id=com.upstars.coinstrike",
+      "weight": 1
+    },
+    {
+      "id": "coin-strike-interstitial",
+      "format": "image",
+      "placements": [
+        "interstitial"
+      ],
+      "image_url": "https://vachek-hooves.github.io/10823-FortuneCoinRoyal_house_ad/interstitial_full.png",
+      "icon_url": "",
+      "title": "Coin Strike",
+      "body": "Free social slots game. No real money, no payouts.",
+      "cta_text": "PLAY FREE",
+      "bundle_id": "com.upstars.coinstrike",
+      "store_url": "https://play.google.com/store/apps/details?id=com.upstars.coinstrike",
+      "weight": 1
+    }
+  ]
 }
