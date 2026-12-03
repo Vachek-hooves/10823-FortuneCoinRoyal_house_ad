@@ -8,7 +8,7 @@
     {
       "id": "coin-strike-landscape",
       "format": "image",
-      "placements": ["banner", "interstitial"],
+      "placements": ["banner"],
       "image_url": "https://vachek-hooves.github.io/10823-FortuneCoinRoyal_house_ad/banner_landscape.png",
       "icon_url": "",
       "title": "Coin Strike",
